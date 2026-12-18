@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "opvisual",
+  "version": "1.0.0",
+  "name": "OpVisual",
+  "environment": "client",
+  "entrypoints": { "client": ["opvisual.OpVisual"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
